@@ -3,9 +3,12 @@
     {
       "id": "delivery-demo-site",
       "name": "Delivery demo site",
-      "kind": "platform-application",
+      "kind": "web-app",
       "path": ".",
-      "build": { "command": "npm run build", "output": "dist" }
+      "build": {
+        "command": "npm run build",
+        "output": "dist"
+      }
     }
   ]
 }
