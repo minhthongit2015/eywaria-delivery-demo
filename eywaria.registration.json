@@ -1,0 +1,11 @@
+{
+  "apps": [
+    {
+      "id": "delivery-demo-site",
+      "name": "Delivery demo site",
+      "kind": "platform-application",
+      "path": ".",
+      "build": { "command": "npm run build", "output": "dist" }
+    }
+  ]
+}
