@@ -1,0 +1,8 @@
+{
+  "name": "eywaria-delivery-demo",
+  "version": "1.0.0",
+  "private": true,
+  "description": "A small web app Eywaria's delivery engine builds and ships end to end: an environment variable set on a system reaches the page Render serves.",
+  "type": "module",
+  "scripts": { "build": "node build.mjs" }
+}
